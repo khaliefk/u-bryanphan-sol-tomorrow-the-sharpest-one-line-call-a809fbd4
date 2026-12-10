@@ -2,13 +2,15 @@
 """SOL Tomorrow: The Sharpest One-Line Call.
 
 Writes one sentence to /output/entry.txt: an exact SOL/USD call for
-tomorrow (10 Dec 2026) plus the single catalyst behind it.
+tomorrow (11 Dec 2026) plus the single catalyst behind it.
 
-The call: November CPI lands soft at -0.1% month-on-month on 10 Dec,
-the single catalyst. An estimated $26.3M of shorts sit stacked from
-$63 up to a $65.20 shelf top (liquidations within 5% above spot, vs
-$2.56M of longs below), so the soft print forces those shorts to buy
-back, squeezing SOL/USD to $65.40, just above the $65.20 shelf top.
+The call: November core CPI prints +0.3% on 10 Dec, the single
+catalyst. Headline consensus sits at -0.1% month-on-month, but core
+has printed +0.3% for three straight months and is the number policy
+watches, so another +0.3% strands the longs who bought the bounce
+from the $52.30 low. Their forced selling cascades an estimated
+$6.95M of long liquidations (within 5% below spot) through the $60
+floor to $57.20, the largest long liquidation cluster below.
 """
 
 import os
@@ -16,9 +18,9 @@ import re
 import sys
 
 ENTRY = (
-    "SOL/USD hits $65.40 tomorrow because CPI at -0.1% forces $26.3M "
-    "of shorts stacked from $63 to buy back, squeezing price just "
-    "above the $65.20 shelf top."
+    "SOL/USD falls to $57.20 tomorrow because core CPI at +0.3% "
+    "strands bounce longs, whose forced selling cascades $6.95M "
+    "through $60 to the $57.20 cluster."
 )
 
 

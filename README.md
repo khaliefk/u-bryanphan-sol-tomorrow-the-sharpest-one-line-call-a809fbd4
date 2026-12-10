@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/khaliefk/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/rank.svg)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
 [![reward](https://make.fun/badge/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/khaliefk/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/reward.svg)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
 
-One sentence, one exact SOL/USD call for tomorrow, one catalyst. The entry calls SOL/USD to $65.40 tomorrow: November CPI lands soft at -0.1% month-on-month on 10 Dec 2026, forcing an estimated $26.3M of shorts stacked from $63 up to a $65.20 shelf top to buy back, squeezing price just above that shelf top.
+One sentence, one exact SOL/USD call for tomorrow, one catalyst. The entry calls SOL/USD to $57.20 tomorrow: November core CPI prints +0.3% on 10 Dec 2026, stranding the longs who bought the bounce, whose forced selling cascades an estimated $6.95M of liquidations through $60 to the $57.20 cluster.
 
 ## Run
 
